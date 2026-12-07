@@ -30,7 +30,7 @@ I enjoy breaking down complex problems into clean, working solutions. I build ma
 
 - [WC2026 Predictor](https://github.com/Frankenstein489/World-cup-prediction): match outcome forecasting with a web app, built with a teammate
 - [Multi-Agent AI Framework Issue Study](https://github.com/Frankenstein489/Mas-experiment): analysis of issues from AutoGen and Semantic Kernel
-- [Course Management System](): full-stack final-year project
+- [Course Management System](https://github.com/Frankenstein489/Coursemanagementsystem): full-stack final-year project
 
 ---
 
