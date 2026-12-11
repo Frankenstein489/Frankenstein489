@@ -38,7 +38,7 @@ I enjoy breaking down complex problems into clean, working solutions. I build ma
 
 ### Languages
 
-- Python, SQL, JavaScript, C#
+- Python, , JavaScript, C#
 
 ### Security and Machine Learning
 
