@@ -1,4 +1,4 @@
-# Pranay
+# Pranay Rai
 
 Developer with a background in Computer Science, focused on machine learning for security.
 
